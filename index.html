@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VidGen Blockchain & AI Studio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>VidGen Blockchain & AI Studio</h1>
+
+<div class="section" id="wallet-section">
+  <h2>1. Wallet Management</h2>
+  <button id="create-wallet-btn">Create New Wallet</button>
+  <div>
+    <label>Public Key:</label>
+    <textarea id="public-key" readonly></textarea>
+  </div>
+  <div>
+    <label>Private Key:</label>
+    <textarea id="private-key" readonly></textarea>
+  </div>
+</div>
+
+<div class="section" id="transaction-section">
+  <h2>2. Create & Sign Transaction</h2>
+  <label>Sender Public Key (paste from above):</label>
+  <textarea id="tx-sender"></textarea>
+  <label>Recipient Public Key:</label>
+  <textarea id="tx-recipient"></textarea>
+  <label>Amount:</label>
+  <input type="number" id="tx-amount" />
+  <button id="sign-and-send-tx-btn">Sign & Send Transaction</button>
+  <pre id="tx-result"></pre>
+</div>
+
+<div class="section" id="mine-section">
+  <h2>3. Mine New Block</h2>
+  <label>Your Miner Address (public key):</label>
+  <textarea id="miner-address"></textarea>
+  <button id="mine-btn">Mine Block</button>
+  <pre id="mine-result"></pre>
+</div>
+
+<div class="section" id="chain-section">
+  <h2>4. View Blockchain</h2>
+  <button id="refresh-chain-btn">Refresh Blockchain</button>
+  <pre id="chain-display"></pre>
+</div>
+
+<div class="section" id="ai-section">
+  <h2>5. AI Text Generation & Reasoning</h2>
+  <label>Enter prompt:</label>
+  <textarea id="ai-prompt"></textarea>
+  <button id="ai-generate-btn">Generate Text</button>
+  <pre id="ai-result"></pre>
+
+  <label>Enter reasoning problem:</label>
+  <textarea id="ai-problem"></textarea>
+  <button id="ai-reason-btn">Get Reasoning</button>
+  <pre id="ai-reason-result"></pre>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/node-forge@1.3.1/dist/forge.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
